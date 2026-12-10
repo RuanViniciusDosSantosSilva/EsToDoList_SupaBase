@@ -85,15 +85,15 @@ def consultar_tarefas():
         # Selecione todas as colunas da(origem) tabela tarefa;
         sql = """
               SELECT
-                idTarefa AS idtarefa,
-                dataPrazo AS data_prazo,
+                idtarefa AS idtarefa,
+                dataprazo AS data_prazo,
                 nomeTarefa AS nome_tarefa,
                 status,
                 descricao,
                 categoria,
                 prioridade
               FROM tarefa
-              ORDER BY dataPrazo, FIELD(prioridade, 'ALTA', 'MEDIA', 'BAIXA')
+              ORDER BY dataprazo, FIELD(prioridade, 'ALTA', 'MEDIA', 'BAIXA')
               """
         # Executa o comando da variável SQL
         cursor.execute(sql)
